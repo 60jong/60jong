@@ -25,6 +25,6 @@
 <h3 align="center">✍️ Blog</h3>
  
 <p align="center">
-  <a href="https://velog.io/@rudwhd515"><img src="https://poststatview-573553839955.asia-northeast1.run.app/api/v2/velog-stat/view?username=rudwhd515&theme=monokai" alt="60jong's velog stats" /></a>
+  <a href="https://velog.io/@rudwhd515"><img src="https://poststatview.60jong.dev/api/v2/velog-stat/view?username=rudwhd515&theme=monokai" alt="60jong's velog stats" /></a>
 </p>
  
